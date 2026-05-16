@@ -1,0 +1,22 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+
+  
+  color: #c199ee;
+  /* button{
+  width: 112px;
+  padding: 4px;
+  margin-right: 4px;
+  box-shadow: 0 4px 6px rgba(107, 114, 128, 0.5), 
+            0 2px 4px rgba(107, 114, 128, 0.3);
+  border-radius: 10px;
+} */
+  
+  
+  
+}
+
